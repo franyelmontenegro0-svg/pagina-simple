@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FC Store | La Tienda del Gol</title>
+    <style>
+        /* Paleta de colores futbolera y moderna */
+        :root {
+            --bg-dark: #0b0f19;
+            --bg-card: #151f32;
+            --verde-cesped: #00ff66;
+            --texto-blanco: #ffffff;
+            --texto-gris: #94a3b8;
+            --borde: #1e293b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--texto-blanco);
+            padding-bottom: 50px;
+        }
+
+        /* Header / Navbar */
+        header {
+            background-color: rgba(21, 31, 50, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid var(--verde-cesped);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header h1 span {
+            color: var(--verde-cesped);
+        }
+
+        /* Banner Principal */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(180deg, rgba(0,255,102,0.1) 0%, rgba(11,15,25,1) 100%);
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            color: var(--texto-gris);
+            font-size: 1.1rem;
+        }
+
+        /* Contenedor de Productos */
+        .productos-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        /* Tarjeta de Producto */
+        .card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--borde);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 255, 102, 0.1);
+            border-color: var(--verde-cesped);
+        }
+
+        /* Contenedor de la foto del producto */
+        .card-img-placeholder {
+            width: 100%;
+            height: 250px;
+            background-color: #1e293b;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 4rem;
+            color: var(--texto-gris);
+        }
+
+        .card-info {
+            padding: 20px;
+        }
+
+        .card-info h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        .card-info p {
+            color: var(--texto-gris);
+            font-size: 0.9rem;
+            height: 40px; /* Limita el texto */
+            overflow: hidden;
+            margin-bottom: 15px;
+        }
+
+        .precio-box {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .precio {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--verde-cesped);
+        }
+
+        /* Botón de compra (Redirige a WhatsApp) */
+        .btn-comprar {
+            display: block;
+            width: 100%;
+            background-color: var(--verde-cesped);
+            color: #000;
+            text-align: center;
+            padding: 12px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: background-color 0.2s;
+        }
+
+        .btn-comprar:hover {
+            background-color: #00cc52;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: var(--texto-gris);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado de la tienda -->
+    <header>
+        <h1>FC <span>STORE</span></h1>
+    </header>
+
+    <!-- Sección de Bienvenida -->
+    <section class="hero">
+        <h2>Equípate como los Pros</h2>
+        <p>Camisetas, botas y accesorios con envío a todo el país.</p>
+    </section>
+
+    <!-- Sección de Vitrina de Productos -->
+    <main class="productos-container">
+
+        <!-- Producto 1 -->
+        <div class="card">
+            <!-- Si tienes foto real, cambia el div de abajo por: <img src="ruta_imagen.jpg" class="card-img-placeholder"> -->
+            <div class="card-img-placeholder">⚽</div>
+            <div class="card-info">
+                <h3>Balón Oficial de Champions</h3>
+                <p>El balón de las noches mágicas. Máximo agarre y control total.</p>
+                <div class="precio-box">
+                    <span class="precio">$35.00</span>
+                </div>
+                <!-- Reemplaza el número de teléfono por el tuyo en el enlace de abajo -->
+                <a href="https://wa.me/1234567890?text=Hola,%20me%20interesa%20el%20Balon%20de%20Champions" target="_blank" class="btn-comprar">Comprar por WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Producto 2 -->
+        <div class="card">
+            <div class="card-img-placeholder">👟</div>
+            <div class="card-info">
+                <h3>Botas Predator Elite</h3>
+                <p>Diseñadas para los creadores de juego. Precisión milimétrica.</p>
+                <div class="precio-box">
+                    <span class="precio">$120.00</span>
+                </div>
+                <a href="https://wa.me/1234567890?text=Hola,%20me%20interesa%20las%20Botas%20Predator" target="_blank" class="btn-comprar">Comprar por WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Producto 3 -->
+        <div class="card">
+            <div class="card-img-placeholder">👕</div>
+            <div class="card-info">
+                <h3>Camiseta Real Madrid 25/26</h3>
+                <p>Versión jugador. Tela transpirable de alta tecnología.</p>
+                <div class="precio-box">
+                    <span class="precio">$85.00</span>
+                </div>
+                <a href="https://wa.me/86241222?text=Hola,%20me%20interesa%20la%20Camiseta%20del%20Real%20Madrid" target="_blank" class="btn-comprar">Comprar por WhatsApp</a>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 FC Store. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
